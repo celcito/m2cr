@@ -1,6 +1,6 @@
-# Vértice Studio
+# M2CR Studio
 
-Site institucional e e-commerce da **Vértice Studio** — estúdio de prototipagem 3D, modelagem, brinquedos sensoriais e cortadores de biscoito personalizados.
+Site institucional e e-commerce da **M2CR Studio** — estúdio de prototipagem 3D, modelagem, brinquedos sensoriais e cortadores de biscoito personalizados.
 
 Portado do projeto Stitch `16832537277350709387` (Studio 3D Prototyping & Printing).
 
@@ -79,9 +79,9 @@ Copie `.env.example` para `.env.local` e preencha:
 
 ```env
 RESEND_API_KEY=re_xxx
-CONTACT_EMAIL=contato@verticestudio.com.br
-RESEND_FROM_EMAIL=Vértice Studio <noreply@verticestudio.com.br>
-NEXT_PUBLIC_SITE_URL=https://verticestudio.com.br
+CONTACT_EMAIL=contato@m2crstudio.com.br
+RESEND_FROM_EMAIL=M2CR Studio <noreply@m2crstudio.com.br>
+NEXT_PUBLIC_SITE_URL=https://m2crstudio.com.br
 ```
 
 Sem essas envs, os endpoints `/api/contact` e `/api/custom-order` entram em modo stub (validam e respondem 200 sem enviar).

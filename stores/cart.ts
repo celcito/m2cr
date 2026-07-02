@@ -71,7 +71,7 @@ export const useCart = create<CartState>()(
         ),
     }),
     {
-      name: "vertex-studio-cart",
+      name: "m2cr-studio-cart",
       storage: createJSONStorage(() => localStorage),
       partialize: (state) => ({ items: state.items }),
     },

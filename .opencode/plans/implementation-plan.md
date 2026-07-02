@@ -1,6 +1,6 @@
-# Vértice Studio — Plano de Implementação Next.js 15
+# M2CR Studio — Plano de Implementação Next.js
 
-Site institucional da **Vértice Studio** (prototipagem 3D + linha Kids & Food) portado do projeto Stitch `16832537277350709387`.
+Site institucional da **M2CR Studio** (prototipagem 3D + linha Kids & Food) portado do projeto Stitch `16832537277350709387`.
 
 ## Stack & Decisões
 
@@ -29,8 +29,8 @@ Site institucional da **Vértice Studio** (prototipagem 3D + linha Kids & Food) 
 
 | URL | Página | Label visível |
 |---|---|---|
-| `/` | Home Vértice Studio | "Início" |
-| `/kids-food` | Home Vértice Kids & Food | "Kids & Food" |
+| `/` | Home M2CR Studio | "Início" |
+| `/kids-food` | Home M2CR Kids & Food | "Kids & Food" |
 | `/services` | Serviços | "Serviços" |
 | `/toys` | Brinquedos Sensoriais | "Brinquedos" |
 | `/shop` | Loja Cortadores | "Loja" |
@@ -42,7 +42,7 @@ Site institucional da **Vértice Studio** (prototipagem 3D + linha Kids & Food) 
 ## Estrutura de arquivos
 
 ```
-vertexStudio/
+m2cr/
 ├── app/
 │   ├── layout.tsx
 │   ├── page.tsx
@@ -83,20 +83,21 @@ vertexStudio/
 └── README.md
 ```
 
-## Design System — Vertex Geometric Studio
+## Design System — M2CR Studio
 
-Paleta 1:1 com `DESIGN.md`:
-- Primary: `#3b309e` / Primary Container: `#534ab7`
-- Secondary: `#006b57` / Secondary Container: `#7ef4d4`
-- Tertiary: `#553f00` (yellow)
-- Surfaces: `#fbf8fe` (base) → gradiente até `#e4e1e7`
-- Extras: `vertex-glow: #9D95FF`, `surface-soft: #F8F9FE`, `grid-line: #E2E4F0`
+Paleta do cubo 3D M2CR:
+- Primary: `#7C3AED` (roxo) / Primary Container: `#EDE9FE`
+- Secondary: `#F97316` (laranja) / Secondary Container: `#FFF7ED`
+- Tertiary: `#3B82F6` (azul) / Tertiary Container: `#EFF6FF`
+- Amber: `#F59E0B` (destaque)
+- Surfaces: `#F7F6F3` (base) → `#1A1A1A` (dark)
+- Extras: `brand-glow: #A78BFA`, `surface-soft: #FAF9F7`, `grid-line: #E3E0DB`
 
 Tipografia: **Hanken Grotesk** (única), escala `display-lg / headline-lg / headline-md / body-lg / body-md / label-md / label-sm`.
 
 Espaçamento: 8px baseline, 64px margem desktop, 1280px max-width.
 
-Sombras: Level 1 = `0 4px 20px rgba(83,74,183,0.08)`, Vertex Glow = `0 0 20px rgba(157,149,255,0.5)`.
+Sombras: Level 1 = `0 4px 20px rgba(44,44,42,0.06)`, Brand Glow = `0 0 24px rgba(139,92,246,0.25)`.
 
 ## Padrão SDK com Web APIs (Resend)
 
